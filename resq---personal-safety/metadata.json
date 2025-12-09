@@ -1,0 +1,9 @@
+{
+  "name": "ResQ - Personal Safety",
+  "description": "Immediate emergency response and AI-powered safety tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
